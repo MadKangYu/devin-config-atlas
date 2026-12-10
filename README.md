@@ -4,7 +4,7 @@
 2026-12-10 세션에서 조사 → 구축 → 시각화 → 배포 → GitHub 정리까지 진행한 결과물.
 
 - 라이브 뷰어(보호됨): https://devin-config-site.vercel.app
-- 다이어그램 원본: `diagrams/*.html` (archify 생성, 단일 파일·오프라인 열람 가능)
+- 다이어그램 원본: `site/diagrams/*.html` (archify 생성, 단일 파일·오프라인 열람 가능)
 
 ## 1. Devin CLI — 3개의 서랍 (초보자용)
 
@@ -34,12 +34,31 @@ Supabase 연동 시: pane 안의 codex 에이전트가 supabase MCP로 DB를 조
 
 ![세션 진행 타임라인](assets/session-progress.svg)
 
+## 실제 설정 파일 (`devin-config/`)
+
+이번 세션에서 만든 글로벌 설정 원본. 홈 gitignore 대상이라 별도 버전 관리가 필요한 파일들.
+
+| 리포 경로 | 설치 위치 |
+|---|---|
+| `devin-config/AGENTS.md` | `~/.config/devin/AGENTS.md` |
+| `devin-config/skills/<name>/SKILL.md` | `~/.config/devin/skills/<name>/SKILL.md` |
+
+설치:
+
+```bash
+cp -r devin-config/AGENTS.md ~/.config/devin/AGENTS.md
+cp -r devin-config/skills/* ~/.config/devin/skills/
+devin skills list   # 인식 확인
+```
+
 ## 디렉터리
 
 | 경로 | 내용 |
 |---|---|
-| `diagrams/*.html` | archify 인터랙티브 HTML (다크/라이트 테마·모션) |
+| `site/diagrams/*.html` | archify 인터랙티브 HTML (다크/라이트 테마·모션) |
 | `assets/*.svg` | README 삽입용 정적 SVG (다크 테마) |
+| `site/` | GitHub Pages 발행 폴더 — index.html + 다이어그램 |
+| `devin-config/` | ~/.config/devin에 설치하는 실제 설정 원본 |
 
 ## 근거와 한계
 
