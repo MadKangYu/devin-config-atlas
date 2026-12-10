@@ -4,7 +4,7 @@
 2026-12-10 세션에서 조사 → 구축 → 시각화 → 배포 → GitHub 정리까지 진행한 결과물.
 
 - 라이브 뷰어(보호됨): https://devin-config-site.vercel.app
-- 다이어그램 원본: `site/diagrams/*.html` (archify 생성, 단일 파일·오프라인 열람 가능)
+- 다이어그램 원본: `docs/diagrams/*.html` (archify 생성, 단일 파일·오프라인 열람 가능)
 
 ## 1. Devin CLI — 3개의 서랍 (초보자용)
 
@@ -55,9 +55,9 @@ devin skills list   # 인식 확인
 
 | 경로 | 내용 |
 |---|---|
-| `site/diagrams/*.html` | archify 인터랙티브 HTML (다크/라이트 테마·모션) |
+| `docs/diagrams/*.html` | archify 인터랙티브 HTML (다크/라이트 테마·모션) |
 | `assets/*.svg` | README 삽입용 정적 SVG (다크 테마) |
-| `site/` | GitHub Pages 발행 폴더 — index.html + 다이어그램 |
+| `docs/` | GitHub Pages 발행 폴더 — index.html + 다이어그램 |
 | `devin-config/` | ~/.config/devin에 설치하는 실제 설정 원본 |
 
 ## 근거와 한계
