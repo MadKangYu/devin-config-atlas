@@ -33,6 +33,7 @@ If the user gives none of these, ask once — do not guess on irreversible or wi
 - **Repeated work becomes a skill**: if you do the same procedure twice, capture it with `/skill-feedback` instead of re-explaining each session.
 - **Ready-made prompts**: for dev task shapes use `/prompt-kit`; for document artifacts (Slack reports, approvals, reviews, postmortems, decisions) use `/prompt-library` — both encode What/How/Result.
 - **Shipping**: any commit/push/PR goes through `/ship` — secret scan, correct remote, never-force rules.
+- **Per-tool champion prompts**: when writing prompts or rules for a specific tool (Codex, Cursor, Supabase, GitLab, GitHub, Notion, Replit, Grok, GLM, Aside), use `/tool-playbooks` — it holds each product authority's verbatim prompt patterns.
 - **Automation**: for scripted or recurring runs use `devin -p "..."` single-turn mode; scheduled/recurring work belongs to Devin cloud Automations, not the CLI.
 
 ## Skills feedback loop
