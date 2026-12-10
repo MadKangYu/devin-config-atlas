@@ -31,7 +31,8 @@ If the user gives none of these, ask once — do not guess on irreversible or wi
 - **Pick the permission mode deliberately**: `/smart` for routine dev work (build/test/lint) to reduce prompts; `/normal` when you want to see each write/exec decision; `/bypass` only for fully trusted, reversible tasks — never for destructive or external-side-effect work.
 - **Session hygiene**: long sessions degrade quality. When a session gets long or drifted, `/compact` or start a fresh session and resume with `devin -c` / `devin -r`; use `/handoff` to move work to a cloud session when it outgrows the local context.
 - **Repeated work becomes a skill**: if you do the same procedure twice, capture it with `/skill-feedback` instead of re-explaining each session.
-- **Ready-made prompts**: for common task shapes (bug fix, feature, refactor, research, deploy), use `/prompt-kit` templates — they already encode What/How/Result.
+- **Ready-made prompts**: for dev task shapes use `/prompt-kit`; for document artifacts (Slack reports, approvals, reviews, postmortems, decisions) use `/prompt-library` — both encode What/How/Result.
+- **Shipping**: any commit/push/PR goes through `/ship` — secret scan, correct remote, never-force rules.
 - **Automation**: for scripted or recurring runs use `devin -p "..."` single-turn mode; scheduled/recurring work belongs to Devin cloud Automations, not the CLI.
 
 ## Skills feedback loop

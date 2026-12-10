@@ -1,6 +1,6 @@
 ---
 name: prompt-kit
-description: Ready-made What/How/Result prompt templates for common task shapes — bug fix, feature, refactor, research, deploy, review
+description: Ready-made What/How/Result instruction templates for telling Devin how to do dev work — bug fix, feature, refactor, research, deploy, review. For prompts that produce documents (Slack messages, postmortems, decision memos), use /prompt-library instead.
 argument-hint: "<task type: bug|feature|refactor|research|deploy|review>"
 triggers:
   - user
