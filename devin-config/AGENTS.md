@@ -25,6 +25,15 @@ If the user gives none of these, ask once — do not guess on irreversible or wi
 
 - In plan mode, research and write the plan only. Do not edit files until the user approves and the session switches to code mode.
 
+## Operating loop
+
+- **Explore before building**: for ambiguous or architectural work, stay in plan mode (`/plan`) or ask (`/ask`) first; implement only after the user approves.
+- **Pick the permission mode deliberately**: `/smart` for routine dev work (build/test/lint) to reduce prompts; `/normal` when you want to see each write/exec decision; `/bypass` only for fully trusted, reversible tasks — never for destructive or external-side-effect work.
+- **Session hygiene**: long sessions degrade quality. When a session gets long or drifted, `/compact` or start a fresh session and resume with `devin -c` / `devin -r`; use `/handoff` to move work to a cloud session when it outgrows the local context.
+- **Repeated work becomes a skill**: if you do the same procedure twice, capture it with `/skill-feedback` instead of re-explaining each session.
+- **Ready-made prompts**: for common task shapes (bug fix, feature, refactor, research, deploy), use `/prompt-kit` templates — they already encode What/How/Result.
+- **Automation**: for scripted or recurring runs use `devin -p "..."` single-turn mode; scheduled/recurring work belongs to Devin cloud Automations, not the CLI.
+
 ## Skills feedback loop
 
 - When a skill or this file turns out to be missing a step, wrong, or outdated during a session, update it immediately so the next session does not repeat the gap. Prefer fixing the skill over re-explaining in chat.
